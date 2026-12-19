@@ -1,0 +1,14 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.coverage*
+htmlcov/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+actions_log.jsonl
+.actions-*.tmp
+.env*
+.vscode/
+.idea/
